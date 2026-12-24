@@ -1,12 +1,14 @@
-# SEC321L Lab 12 - Software Documentation
+
+# SEC321L Lab 13 - Software Documentation II
 
 ## Lab Title
-Software Documentation I: User Manuals & Java API Documentation
+Software Documentation II: Code Comments & Maintenance Docs
 
 ## Objectives
-- Add Javadoc comments to public methods.
-- Generate HTML API documentation using Maven.
-- Understand the difference between user manuals and API documentation.
+- Audit inline comments and Javadoc for accuracy.
+- Identify and correct outdated or misleading comments.
+- Create a maintenance guide for future developers.
+- Regenerate API documentation using Maven.
 
 ## Tools Used
 - Java JDK 17
@@ -17,6 +19,15 @@ Software Documentation I: User Manuals & Java API Documentation
 ## Project
 Library Management System
 
+## Files Updated
+- LibraryService.java
+- BookUnavailableException.java
+- FineCalculator.java
+
+## Documentation Files
+- AUDIT_LOG.md
+- MAINTENANCE.md
+
 ## Generate API Documentation
 Run the following command:
 
@@ -26,3 +37,8 @@ mvn javadoc:javadoc
 Generated HTML API documentation is available in:
 
 target/reports/apidocs/index.html
+
+## Build and Test
+mvn clean install
+
+mvn test
